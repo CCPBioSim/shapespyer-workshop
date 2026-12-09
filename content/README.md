@@ -16,9 +16,9 @@ Jupyter notebooks containing hands-on training material for Shapespyer package -
 
 Run them in this order:
 
-1. `AB_GMX_LIPIDS_WORKFLOW/SHAPESPYER_INTRO.ipynb`: a short introduction (~10 mins); **Colab-ready** version: `AB_GMX_LIPIDS_WORKFLOW/_ipynb_colab/SHAPESPYER_INTRO_Colab.ipynb`.
-2. `AK_PROJECTS/0?_*.ipynb`: an overview of a GUI backend APIs and User Project structure; run in the order of the numercial index of notebooks (~30 mins); **Colab-ready** version: https://github.com/seventil/shapespyer-workshop/tree/main.
-3. `AB_GMX_LIPIDS_WORKFLOW/GMX_LIPID_VESICLE.ipynb`: from SMILES to multicomponent lipid vesicle structure - using Shapespyer CLI with hints for preparing Gromacs simulations (~40 mins); **Colab-ready** version: `AB_GMX_LIPIDS_WORKFLOW/_ipynb_colab/GMX_LIPID_VESICLE_Colab.ipynb`.
-4. `VL_NAMD_BILAYERS/Shapespyer_Workshop[_50 min].ipynb`: building planar lipid bilayers with inclusion of proteins and preparation of NAMD simulations (~50 mins); the maim tutorial is already **Colab-ready** (combined version).
+1. `AB_GMX_LIPIDS_WORKFLOW/SHAPESPYER_INTRO.ipynb`: a short introduction (~10 mins).
+2. `AK_PROJECTS/0?_*.ipynb`: an overview of a GUI backend APIs and User Project structure; run in the order of the numercial index of notebooks (~30 mins).
+3. `AB_GMX_LIPIDS_WORKFLOW/GMX_LIPID_VESICLE.ipynb`: from SMILES to multicomponent lipid vesicle structure - using Shapespyer CLI with hints for preparing Gromacs simulations (~40 mins).
+4. `VL_NAMD_BILAYERS/Shapespyer_Workshop[_50 min].ipynb`: building planar lipid bilayers with inclusion of proteins and preparation of NAMD simulations (~50 mins).
 
 Documentation on Zenodo: **DOI:10.5281/zenodo.19074587** (all versions) : https://zenodo.org/records/19074587
